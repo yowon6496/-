@@ -19,9 +19,33 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: 'NitroChargers';
+    src: url('fonts/NitroChargers.otf');
+}
+
 body {
     font-family: 'KboDiamondGothic', sans-serif;
     font-weight: 300;
+    margin: 0;
+    background: #000000;
+    color: #ffff;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin: 0
+}
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
 }
 
 .eyebrow {
@@ -32,21 +56,48 @@ body {
 
 .eyebrow-red {
     color: #ED1A23;
+    margin-right: 10px;
 }
 
-main {
-    margin-top: 200px;
-}
 
 .eyebrow,
 .section-title {
-    padding-left: 20px;
+    padding-left: 52px;
+    font-size: 26px;
+    font-weight: 300;
 }
 
 .section-title {
-    font-size: 70px;
+    font-size: 88px;
+    padding-left: 52px;
+    margin-top: 16px;
+    font-weight: 700;
+    line-height: 1;
 }
 
 html {
     scroll-behavior: smooth;
+}
+
+.btn {
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    height: 56px;
+    padding: 0 32px;
+    border-radius: 999px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 300;
+
+}
+
+.is-red {
+    background: #ED1A23;
+}
+
+.is-line {
+    border: 1.5px solid #ffff;
 }

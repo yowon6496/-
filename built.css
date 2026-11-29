@@ -1,162 +1,149 @@
-body {
-    background-color: #000000;
-    color: #ffff;
-    margin: 0;
-}
-
-h1,
-h2,
-h3,
-p {
-    margin: 0;
-}
-
-
 .built-body {
     display: flex;
     /* 사진,프로필 가로로*/
-    padding: 60px 60px 0 60px;
-    gap: 140px;
-}
-
-.built-profile-01 {
-    display: flex;
+    padding-left: 6.7vw;
+    gap: 3.3vw;
+    margin-top: 80px;
     align-items: flex-end;
-    justify-content: space-between;
-    padding-right: 80px;
 }
-
 
 .built-image {
     position: relative;
-    border: 2px solid yellow;
-
+    flex-shrink: 0;
+    width: 40.6vw;
+    height: 43.3vw;
 }
 
 .built-image img {
-    position: relative;
+    position: absolute;
     z-index: 2;
-    width: 500px;
+    width: 33.6vw;
     height: auto;
-    top: 80px;
+    left: 0;
+    bottom: 0;
 }
 
 .built-number {
     position: absolute;
-    top: -150px;
-    left: 50px;
-    font-size: 350px;
+    top: -1.6vw;
+    left: 3.9vw;
+    z-index: 1;
+    font-size: 18vw;
     font-weight: 700;
+    line-height: 1;
+    font-family: 'NitroChargers', sans-serif;
+    background: linear-gradient(90deg, #ED1A23 0%, #f7a4a7 55%, #ffffff 80%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
 }
 
 .built-profile {
-    flex: 1;
-    flex-wrap: wrap;
-    gap: 40px 80px;
+    width: 39vw;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 72px;
+
 }
 
 .built-profile-information {
     display: flex;
     flex-direction: column;
-    font-size: 20px;
+    font-size: 23px;
     font-weight: 300;
-    gap: 30px;
+    gap: 18px;
+    line-height: 1.25;
 }
 
 .built-name {
     font-weight: 700;
-    font-size: 70px;
+    font-size: 84px;
+    line-height: 1;
 }
 
 .team-name {
-    font-size: 25px;
+    font-size: 30px;
     font-weight: 500;
 }
 
 .team-name-red {
     color: #ED1A23;
-}
-
-.built-profile-award {
-    display: flex;
-    flex-direction: column;
-    font-size: 15px;
-    gap: 18px;
-}
-
-.built-profile-award img {
-    height: 30px;
-    width: auto;
+    font-weight: 700;
 }
 
 .score {
-    width: 100%;
     display: flex;
-    flex-wrap: wrap;
-    gap: 30px 60px;
-    padding: 16px;
-    border-left: 1px solid #ffff;
-    border-bottom: 1px solid #ffff;
-    margin-top: 40px;
-    margin-bottom: 40px;
-}
-
-.built-score-title {
-    width: 100%;
-    font-size: 22px;
-    font-weight: 500;
+    gap: 2.9vw;
+    margin-top: 64px;
 }
 
 .built-score-name {
-    font-size: 30px;
+    font-size: 36px;
     font-weight: 700;
+    line-height: 1;
 }
 
 .built-score-value {
-    font-size: 60px;
+    font-size: 3.75vw;
     font-weight: 700;
+    line-height: 1;
 }
 
 .built-band {
-    height: 60px;
+    height: 57px;
     background: linear-gradient(90deg, #e3141f, #160001);
     display: flex;
     justify-content: flex-end;
     align-items: center;
-    gap: 30px;
-    padding-right: 50px;
+    gap: 40px;
+    padding-right: 9vw;
 }
 
 .built-band-name {
-    font-size: 22px;
+    font-size: 30px;
     font-weight: 700;
 }
 
 .built-band img {
-    height: 100px;
+    height: 125px;
     width: auto;
 }
 
 .profile-btn {
     display: flex;
-    gap: 20px;
-}
-
-.btn {
-    display: inline-block;
-    padding: 10px 25px;
-    border-radius: 999px;
-    color: #ffff;
-    text-decoration: none;
-    font-size: 15px;
+    justify-content: space-between;
+    margin-top: 96px;
     font-weight: 300;
 
 }
 
-.is-red {
-    background: #ED1A23
+.profile-btn .btn {
+    width: 48%;
+    padding: 0 12px;
 }
 
-.is-line {
-    border: 1.5px solid #ffff;
+.built {
+    position: relative;
+    padding-top: 356px;
+    overflow: hidden;
+    padding-bottom: 40px;
+}
+
+.built-bg {
+    position: absolute;
+    /*배경 이미지 넣는 방법 ai활용*/
+    top: 59px;
+    left: 25.6vw;
+    width: 77vw;
+    height: auto;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.built .eyebrow,
+.built .section-title,
+.built-body,
+.built-band {
+    position: relative;
+    z-index: 1;
 }
