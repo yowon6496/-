@@ -46,3 +46,7 @@ main {
 .section-title {
     font-size: 70px;
 }
+
+html {
+    scroll-behavior: smooth;
+}
