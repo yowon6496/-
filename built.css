@@ -1,6 +1,5 @@
 .built-body {
     display: flex;
-    /* 사진,프로필 가로로*/
     padding-left: 6.7vw;
     gap: 3.3vw;
     margin-top: 80px;
@@ -78,7 +77,7 @@
 }
 
 .built-score-name {
-    font-size: 36px;
+    font-size: 1.9vw;
     font-weight: 700;
     line-height: 1;
 }
@@ -120,6 +119,7 @@
 .profile-btn .btn {
     width: 48%;
     padding: 0 12px;
+    /* 버튼안에 글씨 패딩이엿슨..*/
 }
 
 .built {
@@ -127,6 +127,7 @@
     padding-top: 356px;
     overflow: hidden;
     padding-bottom: 40px;
+    /*케이티 로고 때문에 패딩을 줘야지 밴드에있는 로고가 안잘림 !*/
 }
 
 .built-bg {
