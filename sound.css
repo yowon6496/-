@@ -1,58 +1,55 @@
 .sound {
-    padding-top: 200px;
+    padding-top: 180px;
     position: relative;
 }
 
 .sound-body {
     position: relative;
-    border: 2px solid #ffff;
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    padding: 0px 100px 200px 100px;
+    padding: 0px 0 52px 52px;
     z-index: 2;
+    margin-top: 100px;
 }
 
 .sound-list {
     display: flex;
-    gap: 100px;
+    gap: 9vw;
+    padding-bottom: 13.5vw;
 }
 
 .sound-cover {
-    width: 350px;
+    width: 22.8vw;
     height: auto;
+    object-fit: cover;
     border: 3px solid #ffff;
 }
 
 .sound-player {
-    width: 580px;
+    width: 38.5vw;
     height: auto;
-    display: block;
-    position: relative;
-    top: 180px;
+    margin-bottom: -0.75vw;
 }
 
-.sound-wave {
-    width: 100%;
-    height: auto;
-    display: block;
-}
 
 .sound-bar {
     width: 100%;
-    height: 30px;
+    height: 52px;
     display: block;
 }
 
 .sound-card {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     gap: 5px;
 }
 
 .cover-name {
     font-weight: 500;
+    font-size: 1.35vw;
+    color: #ED1A23;
 }
 
 .sound-deco {
@@ -61,4 +58,21 @@
     left: 0;
     right: 0;
     bottom: 0;
+}
+
+.sound-wave {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.sound-song-name {
+    font-size: 1.35vw;
+    font-weight: 500;
+    margin-top: 6px;
+}
+
+.sound-song-artist {
+    font-size: 1.2vw;
+    font-weight: 300;
 }
