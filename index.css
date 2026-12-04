@@ -102,3 +102,9 @@ html {
 .is-line {
     border: 1.5px solid #ffff;
 }
+
+.footer-copy {
+    font-size: 28px;
+    font-weight: 300;
+    color: #777777;
+}
