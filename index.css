@@ -92,19 +92,45 @@ html {
     font-size: 18px;
     font-weight: 300;
     white-space: nowrap;
+    transition: transform 0.2s ease-in, background-color 0.2s, color 0.2s;
+}
 
+.btn:hover {
+    transform: translateY(-4px);
+    transition: transform 0.3s ease-out, background-color 0.3s, color 0.3s;
 }
 
 .is-red {
     background: #ED1A23;
 }
 
+.is-red:hover {
+    background: #ff3b43;
+}
+
 .is-line {
     border: 1.5px solid #ffff;
+}
+
+.is-line:hover {
+    background: #ffffff;
+    color: #000000;
 }
 
 .footer-copy {
     font-size: 28px;
     font-weight: 300;
     color: #777777;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }

@@ -149,3 +149,25 @@
     position: relative;
     z-index: 1;
 }
+
+
+
+.built .eyebrow {
+    animation: fadeUp 0.8s ease-out forwards;
+}
+
+.built .section-title {
+    animation: fadeUp 0.8s ease-out forwards;
+}
+
+.built-number {
+    animation: fadeUp 0.8s ease-out forwards;
+}
+
+.built-image img {
+    animation: fadeUp 0.8s ease-out forwards;
+}
+
+.built-profile {
+    animation: fadeUp 0.8s ease-out forwards;
+}
