@@ -49,4 +49,98 @@
         background: #ffffff;
     }
 
+    /*built*/
+    .built {
+        display: flex;
+        flex-direction: column;
+        padding-top: 48px;
+        padding-bottom: 0;
+    }
+
+    .built-bg {
+        display: none;
+    }
+
+    .built .section-title {
+        max-width: 320px;
+    }
+
+    .built-body {
+        display: contents;
+    }
+
+    .built-image {
+        order: 1;
+        width: 100%;
+        height: 400px;
+        margin-top: 0;
+    }
+
+    .built-band {
+        order: 2;
+        justify-content: center;
+        height: 44px;
+        gap: 12px;
+        padding-right: 0;
+    }
+
+    .built-profile {
+        order: 3;
+        width: 100%;
+        padding: 16px 20px 0;
+    }
+
+    .built-image img {
+        left: 20px;
+        width: 340px;
+    }
+
+    .built-number {
+        top: 0;
+        left: 16px;
+        font-size: 194px;
+    }
+
+    .built-profile-information {
+        font-size: 16px;
+        gap: 8px;
+    }
+
+    .built-name {
+        font-size: 40px;
+    }
+
+    .team-name {
+        font-size: 18px;
+    }
+
+    .profile-btn {
+        margin-top: 24px;
+    }
+
+    .score {
+        justify-content: flex-start;
+        gap: 44px;
+        margin-top: 28px;
+        padding-top: 16px;
+        border-top: 1px solid #444444;
+    }
+
+    .built-score-name {
+        font-size: 16px;
+    }
+
+    .built-score-value {
+        font-size: 34px;
+    }
+
+    .built-band-name {
+        font-size: 17px;
+    }
+
+    .built-band img {
+        height: 56px;
+    }
+
+
 }
