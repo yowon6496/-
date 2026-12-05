@@ -1,7 +1,7 @@
 @media (max-width: 1023px) {
     .eyebrow {
         padding-left: 20px;
-        font-size: 14px;
+        font-size: 13px;
     }
 
     .eyebrow-red {
@@ -144,7 +144,7 @@
 
     /*record*/
     .record {
-        padding-top: 64px;
+        padding-top: 80px;
         padding-bottom: 0;
     }
 
@@ -207,4 +207,42 @@
         display: none;
     }
 
-}
+    /*archive*/
+    .archive {
+        padding-top: 80px;
+    }
+
+    .archive-list {
+        gap: 12px;
+        margin-top: 29px;
+        padding: 21px 20px 16px;
+    }
+
+    .archive-card {
+        width: 280px;
+        gap: 12px;
+        border-radius: 16px;
+        padding: 12px 12px 20px;
+    }
+
+    .archive-img {
+        border-radius: 16px;
+    }
+
+    .archive-info {
+        flex-direction: column;
+        gap: 6px;
+        font-size: 12px;
+    }
+
+    .archive-card-title {
+        font-size: 16px;
+    }
+
+    .archive-card .btn {
+        width: auto;
+        height: 40px;
+        padding: 0 20px;
+        font-size: 12px;
+
+    }
