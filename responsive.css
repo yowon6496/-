@@ -142,5 +142,69 @@
         height: 56px;
     }
 
+    /*record*/
+    .record {
+        padding-top: 64px;
+        padding-bottom: 0;
+    }
+
+    .record-stripes {
+        display: none;
+    }
+
+    .record-body {
+        margin-top: 16px;
+        padding-top: 0;
+    }
+
+    .record-list {
+        gap: 10px;
+    }
+
+    .record-bar {
+        height: 64px;
+        padding-left: 32px;
+        clip-path: polygon(24px 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .bar-1 {
+        width: 37%;
+    }
+
+    .bar-2 {
+        width: 47%;
+    }
+
+    .bar-3 {
+        width: 63%;
+    }
+
+    .bar-4 {
+        width: 79%;
+    }
+
+    .bar-5 {
+        width: 95%;
+    }
+
+    .record-label {
+        width: auto;
+        margin-right: 4px;
+        font-size: 12px;
+    }
+
+    .record-value {
+        font-size: 26px;
+    }
+
+    .record-logo {
+        top: 30px;
+        right: 26px;
+        width: 150px;
+    }
+
+    .record-player {
+        display: none;
+    }
 
 }
