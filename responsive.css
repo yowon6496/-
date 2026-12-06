@@ -256,7 +256,7 @@
         align-items: center;
         gap: 60px;
         margin-top: 40px;
-        padding-bottom: 0 20px 20px;
+        padding: 0 20px 20px;
     }
 
     .sound-list {
@@ -333,7 +333,7 @@
 
     .swing {
         font-size: 40px;
-        mrgin-top: 20px;
+        margin-top: 20px;
     }
 
     .swing-en {
